@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Merito Business Club - koło naukowe biznesu przy WSB Merito w Poznaniu</title>
+<meta name="description" content="Merito Business Club to koło naukowe przy Uniwersytecie WSB Merito w Poznaniu. Łączymy ambitnych studentów z przedstawicielami biznesu: warsztaty, projekty i sieć kontaktów.">
+<meta name="theme-color" content="#0A0F1C">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-tel-864.webp" imagesrcset="img/hero-tel-600.webp 600w, img/hero-tel-864.webp 864w" imagesizes="100vw" media="(max-width: 760px)">
+<link rel="preload" as="image" href="img/hero-2048.webp" imagesrcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w" imagesizes="100vw" media="(min-width: 761px)">
+<style>
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-ext-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-ext-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-ext-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0100-024F}
+:root{--blue:#004AAD;--blue-d:#003A8A;--blue-l:#4D8DFF;--ink:#000;--txt:#1A1D24;--mut:#545B68;--line:#DDE1E8;--bg2:#F2F4F7;--dark:#0A0F1C;--head:72px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{margin:0;font:400 17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);margin:0;line-height:1.12;letter-spacing:-.015em}
+h2{font-size:clamp(30px,4.2vw,50px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 26px;border-radius:0;font:700 16px/1 Montserrat,sans-serif;text-decoration:none;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-d)}
+.btn-line{border-color:#fff;color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+.btn-dark{border-color:var(--ink);color:var(--ink)}
+.btn-dark:hover{background:var(--ink);color:#fff}
+.btn .o{width:14px;height:14px;border:2.5px solid currentColor;border-radius:50%;flex:none}
+
+/* naglowek */
+.top{position:fixed;inset:0 0 auto;z-index:50;height:var(--head);display:flex;align-items:center;transition:background .25s,box-shadow .25s;color:#fff}
+.top.on{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1400px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:800 17px/1.05 Montserrat,sans-serif;letter-spacing:-.01em}
+.brand svg{width:46px;height:46px;flex:none}
+.brand small{display:block;font:600 12px/1.2 Inter,sans-serif;opacity:.8;letter-spacing:0;margin-top:3px}
+.logo-bg{fill:#fff}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{text-decoration:none;font:600 15px/1 Inter,sans-serif}
+.nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.burger{display:none;background:none;border:0;color:inherit;width:46px;height:46px;padding:11px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;margin:5px 0;transition:transform .2s,opacity .2s}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--dark)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:50% 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,10,20,.88) 0%,rgba(6,10,20,.62) 42%,rgba(6,10,20,.12) 75%),linear-gradient(0deg,rgba(6,10,20,.75) 0%,rgba(6,10,20,0) 45%)}
+.ring{position:absolute;z-index:1;pointer-events:none}
+.hero .ring{right:-6vw;top:50%;width:min(58vw,820px);aspect-ratio:1;transform:translateY(-46%)}
+.hero .ring circle{fill:none;stroke:var(--blue-l);stroke-width:2.2;vector-effect:non-scaling-stroke}
+.hero .wrap{position:relative;z-index:2;width:100%;max-width:1400px;padding-top:calc(var(--head) + 40px);padding-bottom:clamp(48px,9vh,110px)}
+.hero .kto{font:600 16px/1.4 Inter,sans-serif;margin:0 0 18px;display:flex;align-items:center;gap:12px;color:#E6ECF7}
+.hero .kto i{width:16px;height:16px;border:3px solid var(--blue-l);border-radius:50%;flex:none}
+.hero h1{color:#fff;font-weight:800;font-size:clamp(38px,6.1vw,86px);max-width:12.5em;line-height:1.04;letter-spacing:-.025em}
+.hero .lead{font-size:clamp(17px,1.5vw,21px);max-width:36em;margin:24px 0 34px;color:#E9EDF5}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+
+/* o nas */
+.sek{padding:clamp(72px,10vw,130px) 0}
+.onas{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.onas h2{margin-bottom:26px;max-width:12em}
+.onas .big{font-size:clamp(19px,1.6vw,22px);color:var(--ink);line-height:1.55}
+.onas p{color:var(--mut)}
+.fot{position:relative}
+.fot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.fot .ring{left:-11%;bottom:-14%;width:46%;aspect-ratio:1;z-index:-1}
+.fot .ring circle{fill:none;stroke:var(--blue);stroke-width:2;vector-effect:non-scaling-stroke}
+.piecz{position:relative;width:min(100%,460px);aspect-ratio:1;margin:0 auto}
+.piecz::before{content:"";position:absolute;inset:-9%;border:2px solid var(--blue);border-radius:50%}
+.piecz::after{content:"";position:absolute;inset:-21%;border:1px solid var(--line);border-radius:50%}
+.piecz svg{width:100%;height:100%}
+.fot figcaption{font-size:14px;color:var(--mut);margin-top:12px}
+
+/* wartosci */
+.szary{background:var(--bg2)}
+.glowa{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:52px}
+.glowa h2{max-width:13em}
+.glowa p{max-width:30em;color:var(--mut);margin:0}
+.wart{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.wart div{padding:30px 28px 10px 0}
+.wart div+div{padding-left:28px;border-left:1px solid var(--line)}
+.wart h3{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.wart h3 i{width:14px;height:14px;border:3px solid var(--blue);border-radius:50%;flex:none}
+.wart p{color:var(--mut);font-size:16px;margin:0}
+
+/* ciemna: dzialania */
+.ciemna{background:var(--dark);color:#D7DDE8}
+.ciemna h2,.ciemna h3{color:#fff}
+.dzi{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.dzi .lista{margin-top:34px;display:grid;gap:0}
+.dzi article{padding:26px 0;border-top:1px solid rgba(255,255,255,.16)}
+.dzi article:last-child{border-bottom:1px solid rgba(255,255,255,.16)}
+.dzi article h3{margin-bottom:10px}
+.dzi article p{margin:0;font-size:16px}
+.dzi .fot img{aspect-ratio:auto}
+.dzi .piecz{position:relative;width:min(100%,460px);aspect-ratio:1;margin:0 auto}
+.piecz::before{content:"";position:absolute;inset:-9%;border:2px solid var(--blue);border-radius:50%}
+.piecz::after{content:"";position:absolute;inset:-21%;border:1px solid var(--line);border-radius:50%}
+.piecz svg{width:100%;height:100%}
+.fot figcaption{color:#9AA4B5}
+
+/* partnerzy */
+.part{display:flex;align-items:center;gap:clamp(30px,6vw,90px);flex-wrap:wrap}
+.part h2{font-size:clamp(24px,2.6vw,32px);flex:1 1 260px}
+.loga{display:flex;align-items:center;gap:clamp(28px,5vw,70px);flex-wrap:wrap}
+.loga img{width:auto;height:64px;filter:grayscale(1) contrast(1.1);opacity:.85;transition:filter .2s,opacity .2s}
+.loga img:hover{filter:none;opacity:1}
+
+/* opinie */
+.opinie{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px;cursor:grab}
+.opinie::-webkit-scrollbar{display:none}
+.opinie blockquote{margin:0;flex:0 0 min(560px,86%);scroll-snap-align:start;background:#fff;padding:40px 38px;border-top:4px solid var(--blue)}
+.opinie p{font:700 clamp(20px,2vw,25px)/1.4 Montserrat,sans-serif;color:var(--ink);letter-spacing:-.01em}
+.opinie cite{font-style:normal;color:var(--mut);font-size:15px}
+.opinie cite b{color:var(--ink);display:block;font-size:17px}
+
+/* razem */
+.razem{display:grid;grid-template-columns:auto 1fr;gap:clamp(36px,7vw,110px);align-items:center}
+.wzor{position:relative;width:clamp(280px,34vw,460px);aspect-ratio:1.4;display:grid;place-items:center}
+.wzor svg{position:absolute;inset:0;width:100%;height:100%}
+.wzor circle{fill:none;stroke-width:3;vector-effect:non-scaling-stroke}
+.wzor b{position:relative;font:800 clamp(34px,4vw,56px)/1 Montserrat,sans-serif;color:var(--ink);letter-spacing:-.02em;white-space:nowrap;background:#fff;padding:.18em .3em}
+.razem h2{margin-bottom:22px;max-width:13em}
+.razem p{color:var(--mut);max-width:34em}
+.razem .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.dane{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px 44px;font-size:16px}
+.dane b{display:block;color:var(--ink);font-family:Montserrat,sans-serif}
+.dane a{text-decoration:none}
+.dane a:hover{text-decoration:underline}
+
+/* stopka */
+.stopka{background:var(--dark);color:#AEB7C7;padding:56px 0 30px;font-size:15px}
+.stopka .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.stopka .brand{color:#fff;margin-bottom:14px}
+.stopka .logo-bg{fill:var(--dark)}
+.stopka h4{color:#fff;font:700 15px/1.3 Montserrat,sans-serif;margin:0 0 12px}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.stopka .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:20px;font-size:14px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1020px){
+ .wart{grid-template-columns:1fr 1fr}
+ .wart div:nth-child(3){padding-left:0;border-left:0}
+ .wart div:nth-child(n+3){border-top:1px solid var(--line)}
+ .stopka .wrap{grid-template-columns:1fr 1fr}
+ .stopka .wrap>div:first-child{grid-column:1/-1}
+}
+@media (max-width:860px){
+ :root{--head:64px}
+ .burger{display:block}
+ .nav{position:fixed;inset:var(--head) 0 auto;background:#fff;color:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 24px;box-shadow:0 12px 30px rgba(0,0,0,.12);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+ .nav a:not(.btn){padding:15px 0;border-bottom:1px solid var(--line);font-size:17px}
+ .nav .btn{margin-top:18px;justify-content:center;min-height:52px}
+ .menu-on .nav{opacity:1;transform:none;visibility:visible}
+ .menu-on .top{background:#fff;color:var(--ink)}
+ .menu-on .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .menu-on .burger span:nth-child(2){opacity:0}
+ .menu-on .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .onas,.dzi,.razem{grid-template-columns:1fr}
+ .glowa{flex-direction:column;align-items:flex-start;margin-bottom:36px}
+ .piecz{width:min(72%,340px);margin:30px auto 20px}
+ .wzor{margin:0 auto}
+}
+@media (max-width:760px){
+ .hero picture img{object-position:50% 40%}
+ .hero::after{background:linear-gradient(0deg,rgba(6,10,20,.93) 0%,rgba(6,10,20,.78) 46%,rgba(6,10,20,.25) 78%,rgba(6,10,20,.45) 100%)}
+ .hero .ring{display:none}
+ .hero .wrap{padding-bottom:30px;padding-top:calc(var(--head) + 24px)}
+ .hero .kto{font-size:14px;margin-bottom:14px}
+ .hero h1{font-size:clamp(33px,9.4vw,42px)}
+ .hero .lead{font-size:16px;margin:16px 0 24px;line-height:1.55}
+ .hero .cta{flex-direction:column;gap:10px}
+ .hero .btn{justify-content:center;min-height:50px}
+ .brand{font-size:15px}
+ .brand svg{width:40px;height:40px}
+ .wart{grid-template-columns:1fr}
+ .wart div,.wart div+div{padding:24px 0;border-left:0}
+ .wart div+div{border-top:1px solid var(--line)}
+ .opinie blockquote{padding:30px 24px}
+ .stopka .wrap{gap:26px 18px}
+}
+@media (max-width:760px) and (max-height:700px){
+ .hero .kto{margin-bottom:10px}
+ .hero h1{font-size:clamp(30px,8.6vw,38px)}
+ .hero .lead{margin:12px 0 24px;font-size:15.5px}
+ .hero .btn{min-height:48px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="logo" viewBox="0 0 200 200">
+   <circle class="logo-bg" cx="100" cy="100" r="94"/>
+   <circle cx="100" cy="100" r="92" fill="none" stroke="#000" stroke-width="9"/>
+   <circle cx="100" cy="100" r="62" fill="none" stroke="#004AAD" stroke-width="4.5"/>
+   <path id="lg-gora" d="M30 100a70 70 0 0 1 140 0" fill="none"/>
+   <path id="lg-dol" d="M27 100a73 73 0 0 0 146 0" fill="none"/>
+   <text font-family="Montserrat,sans-serif" font-weight="800" font-size="15.5" letter-spacing="1.6" fill="#000"><textPath href="#lg-gora" startOffset="50%" text-anchor="middle">MERITO BUSINESS CLUB</textPath></text>
+   <text font-family="Montserrat,sans-serif" font-weight="800" font-size="13" letter-spacing="2" fill="#000"><textPath href="#lg-dol" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">POZNAŃ</textPath></text>
+   <path d="M70 128V72h15l15 30 15-30h15v56h-14V97l-12 24h-8L84 97v31z" fill="#000"/>
+  </symbol>
+ </defs>
+</svg>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#" aria-label="Merito Business Club - strona główna"><svg aria-hidden="true"><use href="#logo"/></svg><span>Merito Business Club<small>koło naukowe WSB Merito Poznań</small></span></a>
+  <nav class="nav" id="nav" aria-label="Menu główne">
+   <a href="#o-nas">O nas</a>
+   <a href="#dzialania">Projekty</a>
+   <a href="#wspolpraca">Współpraca</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="btn btn-blue" href="https://forms.gle/WvsUK32hjzagm47FA" target="_blank" rel="noopener">Dołącz do koła</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <picture>
+  <source media="(max-width: 760px)" srcset="img/hero-tel-600.webp 600w, img/hero-tel-864.webp 864w" sizes="100vw">
+  <img src="img/hero-2048.webp" srcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w" sizes="100vw" width="2048" height="1153" alt="Spotkanie członków Merito Business Club przy wspólnym stole w sali Uniwersytetu WSB Merito w Poznaniu" fetchpriority="high">
+ </picture>
+ <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49"/></svg>
+ <div class="wrap">
+  <p class="kto"><i></i>Koło naukowe przy Uniwersytecie WSB Merito w Poznaniu</p>
+  <h1>Budujemy przyszłość przez praktykę biznesową</h1>
+  <p class="lead">Łączymy ambitnych studentów z przedstawicielami biznesu. Warsztaty na prawdziwych przypadkach, wspólne projekty i sieć kontaktów, której nie da się wyczytać z podręcznika.</p>
+  <div class="cta">
+   <a class="btn btn-blue" href="https://forms.gle/WvsUK32hjzagm47FA" target="_blank" rel="noopener"><span class="o"></span>Dołącz do koła</a>
+   <a class="btn btn-line" href="#wspolpraca">Współpraca dla firm</a>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="o-nas">
+ <div class="wrap onas">
+  <div>
+   <h2>Powstaliśmy w 2025 roku. Prawie w garażu</h2>
+   <p class="big">Widzieliśmy, że wielu ambitnych studentów realizuje własne projekty w pojedynkę, bez miejsca do spotkań i wymiany doświadczeń. Postanowiliśmy tę barierę zburzyć.</p>
+   <p>Od planu szybko przeszliśmy do działania: statut, struktury wewnętrzne i pierwsze inicjatywy. Nasza historia przypomina drogę startupu, tylko zamiast garażu mamy mury Uniwersytetu WSB Merito. Ta sama energia, ta sama ambicja.</p>
+   <p>Jesteśmy jeszcze przed naszym „exitem”, dlatego chętnie podejmiemy nowe wyzwania i zrobimy coś wielkiego wspólnie z Wami.</p>
+  </div>
+  <div class="piecz" aria-hidden="true"><svg viewBox="0 0 200 200"><use href="#logo"/></svg></div>
+ </div>
+</section>
+
+<section class="sek szary">
+ <div class="wrap">
+  <div class="glowa">
+   <h2>Obszary zainteresowań i nasze wartości</h2>
+   <p>Stawiamy na głębokie zaangażowanie i praktyczne działanie. Tego uczymy się razem, na zajęciach i poza nimi.</p>
+  </div>
+  <div class="wart">
+   <div><h3><i></i>Motywacja</h3><p>Wierzymy w wewnętrzną siłę do ciągłego uczenia się i przekraczania granic. Dostarczamy inspiracji, byś stał się proaktywnym twórcą swojej kariery.</p></div>
+   <div><h3><i></i>Wizja</h3><p>Chcemy być inkubatorem innowatorów. Łączymy wiedzę akademicką z praktyką rynkową i budowaniem sieci kontaktów.</p></div>
+   <div><h3><i></i>Strategia</h3><p>Uczymy myślenia strategicznego, metodyki projektowej i analizy danych. Przygotowujemy do roli efektywnego menedżera albo eksperta.</p></div>
+   <div><h3><i></i>Przywództwo</h3><p>Sztuka inspirowania i brania odpowiedzialności. Rozwijamy kompetencje miękkie i twarde, z naciskiem na etykę biznesu.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sek ciemna" id="dzialania">
+ <div class="wrap dzi">
+  <div>
+   <h2>Nad czym działamy</h2>
+   <div class="lista">
+    <article>
+     <h3>Warsztaty z tworzenia media planu</h3>
+     <p>Pracowaliśmy na realnym case study naszej organizacji. Pod okiem dr. Adama Gubańskiego zaplanowaliśmy kalendarz publikacji, utworzyliśmy persony i ułożyliśmy działania w mediach społecznościowych.</p>
+    </article>
+    <article>
+     <h3>Współpraca z firmami</h3>
+     <p>Łączymy studentów z przedstawicielami biznesu. Dotychczas współpracowaliśmy m.in. z Carlsberg Shared Services i Psychoakademią.</p>
+    </article>
+    <article>
+     <h3>Integracja organizacji studenckich</h3>
+     <p>Potrafimy też dobrze spędzać czas. Wspólne wyjścia z innymi kołami i organizacjami uczelni zacieśniają więzi, które później procentują w projektach.</p>
+    </article>
+   </div>
+  </div>
+  <figure class="fot" style="margin:0">
+   <img src="img/zespol-800.webp" srcset="img/zespol-800.webp 800w, img/zespol-1400.webp 1400w" sizes="(max-width:860px) 100vw, 46vw" width="1400" height="1050" alt="Członkowie Merito Business Club podczas wyjścia integracyjnego" loading="lazy" decoding="async">
+   <figcaption>Wyjście integracyjne z przedstawicielami innych organizacji studenckich uczelni.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="sek" id="wspolpraca" style="padding-bottom:clamp(48px,6vw,80px)">
+ <div class="wrap part">
+  <h2>Dotychczas współpracowaliśmy z</h2>
+  <div class="loga">
+   <img src="img/carlsberg-ss.webp" width="220" height="64" alt="Carlsberg Shared Services" decoding="async">
+   <img src="img/psychoakademia.webp" width="200" height="100" alt="Psychoakademia - Centrum Edukacji Online" style="height:90px" decoding="async">
+  </div>
+ </div>
+</section>
+
+<section class="sek szary">
+ <div class="wrap">
+  <div class="glowa"><h2>Co mówią członkowie koła</h2></div>
+  <div class="opinie" id="opinie">
+   <blockquote><p>„MBC to czysta praktyka. W krótkim czasie nauczyłem się tu więcej o realnym biznesie niż z jakiegokolwiek podręcznika.”</p><cite><b>Wiktor</b>student 3 roku Handlu Międzynarodowego</cite></blockquote>
+   <blockquote><p>„Zyskałam unikalną sieć kontaktów i pewność siebie. To idealne miejsce, by połączyć studia z twardymi wymaganiami rynku.”</p><cite><b>Julia</b>studentka 1 roku Psychologii w Biznesie (studia II stopnia)</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="kontakt">
+ <div class="wrap razem">
+  <div class="wzor" aria-hidden="true">
+   <svg viewBox="0 0 140 100"><circle cx="48" cy="50" r="46" stroke="#000"/><circle cx="92" cy="50" r="46" stroke="#004AAD"/></svg>
+   <b>1+1 &gt; 3</b>
+  </div>
+  <div>
+   <h2>Porozmawiajmy. W kole zawsze wychodzi więcej</h2>
+   <p>Jesteś studentem, wykładowcą, przedstawicielem firmy albo innej organizacji? Chętnie porozmawiamy, bo u nas 1 + 1 to zawsze więcej niż 3. Napisz albo wypełnij krótki formularz, odezwiemy się.</p>
+   <div class="cta">
+    <a class="btn btn-blue" href="https://forms.gle/WvsUK32hjzagm47FA" target="_blank" rel="noopener"><span class="o"></span>Wypełnij formularz</a>
+    <a class="btn btn-dark" href="mailto:meritobusinessclub@gmail.com">Napisz e-mail</a>
+   </div>
+   <div class="dane">
+    <div><b>E-mail</b><a href="mailto:meritobusinessclub@gmail.com">meritobusinessclub@gmail.com</a></div>
+    <div><b>Adres</b>ul. Powstańców Wielkopolskich 2a<br>61-895 Poznań</div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <div>
+   <a class="brand" href="#"><svg aria-hidden="true"><use href="#logo"/></svg><span>Merito Business Club<small>koło naukowe WSB Merito Poznań</small></span></a>
+   <p style="margin:0;max-width:22em">Organizacja stworzona z myślą o przedsiębiorczości i innowacjach.</p>
+  </div>
+  <div><h4>Strona</h4><ul><li><a href="#o-nas">O nas</a></li><li><a href="#dzialania">Projekty</a></li><li><a href="#wspolpraca">Współpraca</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
+  <div><h4>Kontakt</h4><ul><li><a href="mailto:meritobusinessclub@gmail.com">meritobusinessclub@gmail.com</a></li><li>ul. Powstańców Wielkopolskich 2a</li><li>61-895 Poznań</li></ul></div>
+  <div><h4>Obserwuj nas</h4><ul><li><a href="https://www.instagram.com/meritobusinessclub/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/merito-business-club/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.facebook.com/people/Merito-Business-Club/61574507790868/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  <div class="dol">
+   <span>© 2026 Merito Business Club</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=meritobusinessclub.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<script defer src="app.js"></script>
+</body>
+</html>
